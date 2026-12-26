@@ -4,4 +4,4 @@
 
 Live: https://arslan0003031.github.io/
 
-All tools run in the visitor's browser. Files are never uploaded to a server.
+Every tool has its own page under `/tools/<tool-id>/` and runs in the visitor's browser. Files are never uploaded to a server. Built with plain HTML/CSS/JS — no framework, no build cost, hosted free on GitHub Pages.
